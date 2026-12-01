@@ -1,0 +1,12 @@
+# Archivo de datos generado en paralelo (se regenera ejecutando generador.c)
+datos.txt
+
+# Binarios y ejecutables compilados
+*.exe
+*.out
+*.o
+generador
+secuencial
+openmp
+mpi
+cuda

@@ -1,0 +1,5 @@
+# Archivo de nodos para MPI (3 laptops en red, 1 proceso por nodo)
+# Reemplaza estas IPs por las IPs reales de las 3 laptops conectadas al mismo Wi-Fi o Hotspot:
+192.168.1.101 slots=1 max_slots=1
+192.168.1.102 slots=1 max_slots=1
+192.168.1.103 slots=1 max_slots=1
