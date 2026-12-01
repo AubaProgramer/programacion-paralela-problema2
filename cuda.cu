@@ -218,6 +218,11 @@ __global__ void kernel_varianza_pasada2(
 }
 
 int main(void) {
+    printf("=========================================================\n");
+    printf("Integrantes:\n");
+    printf("  - ANGUIANO GARCIA ANGEL YAHIR GUADALUPE\n");
+    printf("  - FIGUEROA ROBLES AXEL ISRAEL\n");
+    printf("=========================================================\n");
     printf("=== Problema 2: Estadisticas Descriptivas [Modalidad: CUDA (GPU)] ===\n");
 
     int device_id = 0;
@@ -383,6 +388,11 @@ int main(void) {
     printf("---------------------------------------------------------\n");
     printf("Tiempo de ejecucion (solo procesamiento GPU): %.6f segundos (%.3f ms)\n",
            tiempo_ejecucion, tiempo_ms);
+    printf("=========================================================\n");
+    printf("Integrantes:\n");
+    printf("  - ANGUIANO GARCIA ANGEL YAHIR GUADALUPE\n");
+    printf("  - FIGUEROA ROBLES AXEL ISRAEL\n");
+    printf("=========================================================\n");
 
     CUDA_CHECK(cudaEventDestroy(ev_inicio));
     CUDA_CHECK(cudaEventDestroy(ev_fin));

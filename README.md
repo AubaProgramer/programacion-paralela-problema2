@@ -1,6 +1,10 @@
 # Trabajo Final: Implementación de Programación Paralela
 ## Problema 2: Estadísticas Descriptivas de un Arreglo (> 10,000,000 datos)
 
+**Integrantes del equipo:**
+* **ANGUIANO GARCIA ANGEL YAHIR GUADALUPE**
+* **FIGUEROA ROBLES AXEL ISRAEL**
+
 Implementación comparativa del cálculo de **10 estadísticas descriptivas** sobre un conjunto de **10,000,080 datos numéricos** (rango `[1, 1,000,000]`) en cuatro paradigmas de programación: **Secuencial**, **OpenMP**, **MPI (en red)** y **CUDA (GPU)**.
 
 ---

@@ -98,6 +98,11 @@ double obtener_tiempo_segundos(void) {
 }
 
 int main(void) {
+    printf("=========================================================\n");
+    printf("Integrantes:\n");
+    printf("  - ANGUIANO GARCIA ANGEL YAHIR GUADALUPE\n");
+    printf("  - FIGUEROA ROBLES AXEL ISRAEL\n");
+    printf("=========================================================\n");
     printf("=== Problema 2: Estadisticas Descriptivas [Modalidad: SECUENCIAL] ===\n");
     printf("Leyendo archivo '%s' (excluido del tiempo de procesamiento)...\n", ARCHIVO_ENTRADA);
 
@@ -223,6 +228,11 @@ int main(void) {
     printf("10. Media geometrica        : %.6f\n", media_geometrica);
     printf("---------------------------------------------------------\n");
     printf("Tiempo de ejecucion (solo procesamiento): %.6f segundos\n", tiempo_ejecucion);
+    printf("=========================================================\n");
+    printf("Integrantes:\n");
+    printf("  - ANGUIANO GARCIA ANGEL YAHIR GUADALUPE\n");
+    printf("  - FIGUEROA ROBLES AXEL ISRAEL\n");
+    printf("=========================================================\n");
 
     free(modas);
     free(freq);
